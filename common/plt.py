@@ -9,9 +9,9 @@ import matplotlib.pyplot as plt
 
 
 
-fig, ax = plt.subplots(figsize=(6, 4))
-ax.plot([1, 2, 3], [1, 4, 2])
-ax.set_title("My Plot")
-ax.set_xlabel("X")
-ax.set_ylabel("Y")
-plt.show()
+# fig, ax = plt.subplots(figsize=(6, 4))
+# ax.plot([1, 2, 3], [1, 4, 2])
+# ax.set_title("My Plot")
+# ax.set_xlabel("X")
+# ax.set_ylabel("Y")
+# plt.show()
